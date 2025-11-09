@@ -57,7 +57,7 @@ It is intended for **medical assistive and rehabilitation robotics**.
 
 ### Assembly Render
 
-![4:1 Planetary Servo Gearbox Assembly](./images/gearbox_assembly_render.png)
+![4:1 Planetary Servo Gearbox Assembly](./Public/gearbox_assembly.png)
 
 The outer shell uses a **lattice-style support structure** for weight reduction while maintaining strength.  
 Internally, a **sun gear, planet gears, and ring gear** work together to amplify torque.
